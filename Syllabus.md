@@ -9,6 +9,11 @@ Location: Shaffer 302
 
 [Link to Paper Repository](https://github.com/matthewdgreen/cryptoengineering)
 
+### Grading
+
+* 40% Presentations
+* 60% Course Final Project 
+
 ### Calendar (TBD)
 
 * January 29: Introduction, logistics, paper selection (Matt lectures on authenticated encryption)
