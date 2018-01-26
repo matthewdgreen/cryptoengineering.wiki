@@ -11,8 +11,9 @@ Location: Shaffer 302
 
 ### Grading
 
-* 40% Presentations
-* 60% Course Final Project 
+* 35% Presentations
+* 50% Course Final Project 
+* 15% Participation
 
 ### Calendar (TBD)
 
