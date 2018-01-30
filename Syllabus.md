@@ -17,7 +17,9 @@ Location: Shaffer 302
 
 ### Calendar (TBD)
 
-* January 29: Introduction, logistics, paper selection (Matt lectures on authenticated encryption)
+* January 29: Introduction, logistics, paper selection (Matt lectures on Dual EC backdoors, Juniper)
+  * [Presentation slides](https://github.com/matthewdgreen/cryptoengineering/blob/master/PRESENTATIONS/Green_1-29_DualECLecture.pdf)
+  * [Paper](https://eprint.iacr.org/2016/376.pdf)
 
 * January 31: Matt lectures on Authenticated Encryption. Some papers:
   * https://eprint.iacr.org/2000/025 (Main paper)
