@@ -19,4 +19,7 @@ Location: Shaffer 302
 
 * January 29: Introduction, logistics, paper selection (Matt lectures on authenticated encryption)
 
-* January 31: Matt lectures
+* January 31: Matt lectures on Authenticated Encryption. Some papers:
+  * https://eprint.iacr.org/2000/025 (Main paper)
+  * https://eprint.iacr.org/2011/269.pdf
+  * https://eprint.iacr.org/2012/631.pdf
