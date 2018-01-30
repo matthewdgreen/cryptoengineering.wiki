@@ -25,3 +25,6 @@ Location: Shaffer 302
   * https://eprint.iacr.org/2000/025 (Main paper)
   * https://eprint.iacr.org/2011/269.pdf
   * https://eprint.iacr.org/2012/631.pdf
+
+* February 5: Gabriel Kaptchuk on Fairness for MPC using blockchains and hardware/obfuscation
+  * https://eprint.iacr.org/2017/1091.pdf (paper)
