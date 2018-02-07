@@ -28,3 +28,8 @@ Location: Shaffer 302
 
 * February 5: Gabriel Kaptchuk on Fairness for MPC using blockchains and hardware/obfuscation
   * https://eprint.iacr.org/2017/1091.pdf (paper)
+
+* February 12: TBD
+
+* February 19: Bailey Parker & Marc Rosen on ORAM
+  * https://eprint.iacr.org/2013/280.pdf (paper)
