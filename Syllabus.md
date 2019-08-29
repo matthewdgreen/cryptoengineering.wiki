@@ -5,8 +5,7 @@ This is a one-semester graduate seminar. Topics will vary from year to year, but
 Emphasis in this course is on understanding how cryptographic issues impact real systems, while maintaining an appreciation for grounding the work in fundamental science. In this course we will focus heavily on security proofs. The course will consist of in-class workshops and interactive discussions. There will be programming assignments and a course project. Students will also be expected to read assigned papers and to present at least one research paper and lead a discussion on it.
 
 MW 12:00 - 1:15 p.m. 
-Location: Shaffer 302
-
+Location: Latrobe 120
 [Link to Paper Repository](https://github.com/matthewdgreen/cryptoengineering)
 
 ### Grading
@@ -17,14 +16,12 @@ Location: Shaffer 302
 
 ### Calendar (TBD)
 
-* January 29: Introduction, logistics, paper selection (Matt lectures on SAT solvers and attacks)
+* August 29: Introduction, logistics, paper selection (Matt lectures on SAT solvers and attacks)
   * [Presentation slides](https://www.dropbox.com/s/6239630bljzy6z3/CCAAttacks.pdf?dl=0)
   * [Paper](https://eprint.iacr.org/2019/958.pdf)
 
-* January 31: Matt lectures
+* September 4: Matt lectures
 
-* February 5: TBD
+* September 9: TBD
 
-* February 12: TBD
-
-* February 19: TBD
+* September 11: TBD
