@@ -17,19 +17,14 @@ Location: Shaffer 302
 
 ### Calendar (TBD)
 
-* January 29: Introduction, logistics, paper selection (Matt lectures on Dual EC backdoors, Juniper)
-  * [Presentation slides](https://github.com/matthewdgreen/cryptoengineering/blob/master/PRESENTATIONS/Green_1-29_DualECLecture.pdf)
-  * [Paper](https://eprint.iacr.org/2016/376.pdf)
+* January 29: Introduction, logistics, paper selection (Matt lectures on SAT solvers and attacks)
+  * [Presentation slides](https://www.dropbox.com/s/6239630bljzy6z3/CCAAttacks.pdf?dl=0)
+  * [Paper](https://eprint.iacr.org/2019/958.pdf)
 
-* January 31: Matt lectures on Authenticated Encryption. Some papers:
-  * https://eprint.iacr.org/2000/025 (Main paper)
-  * https://eprint.iacr.org/2011/269.pdf
-  * https://eprint.iacr.org/2012/631.pdf
+* January 31: Matt lectures
 
-* February 5: Gabriel Kaptchuk on Fairness for MPC using blockchains and hardware/obfuscation
-  * https://eprint.iacr.org/2017/1091.pdf (paper)
+* February 5: TBD
 
 * February 12: TBD
 
-* February 19: Bailey Parker & Marc Rosen on ORAM
-  * https://eprint.iacr.org/2013/280.pdf (paper)
+* February 19: TBD
