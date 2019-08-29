@@ -1,4 +1,4 @@
-# EN 601.745: Advanced Topics in Applied Cryptography (Spring 2019) 
+# EN 601.745: Advanced Topics in Applied Cryptography (Fall 2019) 
 Instructor: Matthew Green
 
 ## Pages 
