@@ -4,9 +4,9 @@ This is a one-semester graduate seminar. Topics will vary from year to year, but
 
 Emphasis in this course is on understanding how cryptographic issues impact real systems, while maintaining an appreciation for grounding the work in fundamental science. In this course we will focus heavily on security proofs. The course will consist of in-class workshops and interactive discussions. There will be programming assignments and a course project. Students will also be expected to read assigned papers and to present at least one research paper and lead a discussion on it.
 
-MW 12:00 - 1:15 p.m. 
-Location: Latrobe 120
-[Link to Paper Repository](https://github.com/matthewdgreen/cryptoengineering)
+* MW 12:00 - 1:15 p.m. 
+* Location: Latrobe 120
+* [Link to Paper Repository](https://github.com/matthewdgreen/cryptoengineering)
 
 ### Grading
 
