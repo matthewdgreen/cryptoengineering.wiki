@@ -3,7 +3,8 @@ Instructor: Matthew Green
 
 ## Pages 
 * [Course Syllabus](Syllabus)
-* [Papers and Materials](https://github.com/matthewdgreen/cryptoengineering)
+* [ACRAB website](https://acrab.isi.jhu.edu) (source for recent papers)
+* [Some background papers and materials](https://github.com/matthewdgreen/cryptoengineering)
 * [Piazza Page](https://piazza.com/class/jzwoj1guzd51b9)
 
 ## Other resources 
