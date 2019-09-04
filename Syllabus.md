@@ -20,8 +20,11 @@ Emphasis in this course is on understanding how cryptographic issues impact real
   * [Presentation slides](https://www.dropbox.com/s/6239630bljzy6z3/CCAAttacks.pdf?dl=0)
   * [Paper](https://eprint.iacr.org/2019/958.pdf)
 
-* September 4: Matt lectures
+* September 4: Gabe Kaptchuk,
+  * Fairplay: https://www.cs.huji.ac.il/project/Fairplay/Fairplay/Fairplay.pdf
+  * Fairplay MP: https://www.cs.huji.ac.il/~noam/FairplayMP.pdf
 
-* September 9: TBD
+* September 9: Tushar Jois
+  * Honeybadger MPC and AynchroMix: https://eprint.iacr.org/2019/883
 
-* September 11: TBD
+* September 11: Discussion of MPC protocols (previous two lectures)
