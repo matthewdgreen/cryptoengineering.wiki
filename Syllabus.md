@@ -28,3 +28,5 @@ Emphasis in this course is on understanding how cryptographic issues impact real
   * Honeybadger MPC and AynchroMix: https://eprint.iacr.org/2019/883
 
 * September 11: Discussion of MPC protocols (previous two lectures)
+
+* October 14: Daniel Hwang
