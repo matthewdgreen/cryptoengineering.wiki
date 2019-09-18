@@ -29,4 +29,6 @@ Emphasis in this course is on understanding how cryptographic issues impact real
 
 * September 11: Discussion of MPC protocols (previous two lectures)
 
-* October 14: Daniel Hwang
+* October 14: Daniel Hwang (TBD)
+
+* October 28: Anuraag Baishya (TBD)
