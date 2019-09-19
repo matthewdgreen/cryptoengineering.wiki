@@ -42,3 +42,5 @@ Emphasis in this course is on understanding how cryptographic issues impact real
 * October 28: Anuraag Baishya (TBD)
 
 * November 4: Tiger Gao (TBD)
+
+* November 11: Lionel Eisenberg (TBD)
