@@ -37,4 +37,6 @@ Emphasis in this course is on understanding how cryptographic issues impact real
 
 * October 14: Daniel Hwang (TBD)
 
+* October 21: Sunitha Narayan (TBD)
+ 
 * October 28: Anuraag Baishya (TBD)
