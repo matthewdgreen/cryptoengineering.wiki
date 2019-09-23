@@ -44,3 +44,5 @@ Emphasis in this course is on understanding how cryptographic issues impact real
 * November 4: Tiger Gao (TBD)
 
 * November 11: Lionel Eisenberg (TBD)
+
+* November 18: Howy Ho (TBD)
